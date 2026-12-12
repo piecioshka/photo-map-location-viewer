@@ -17,9 +17,7 @@ import {
   type FeatureSettings,
 } from "./services/settings";
 import { setDateLocale } from "./photo/photo";
-import { initMonitoring } from "./services/monitoring";
 import { isFeatureEnabled } from "./services/feature-flags";
-import { initConsent, openConsentPreferences } from "./services/consent";
 import {
   loadLanguage,
   sanitizeLanguage,
@@ -81,12 +79,6 @@ const input = byId("file-input", HTMLInputElement);
 const folderInput = byId("folder-input", HTMLInputElement);
 const folderPicker = byId("folder-picker", HTMLElement);
 const dropOverlay = byId("drop-overlay", HTMLElement);
-
-void initMonitoring();
-initConsent(loadLanguage());
-document
-  .getElementById("cookie-settings")
-  ?.addEventListener("click", openConsentPreferences);
 
 byId("app-version", HTMLElement).textContent = __APP_VERSION__;
 

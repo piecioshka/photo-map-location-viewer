@@ -59,7 +59,7 @@
 - 💾 Photo metadata lives in `localStorage`, thumbnails/previews/originals in IndexedDB — a reload restores your whole session
 - ⏳ A loader in the top bar shows progress while photos are processed or restored
 - 🔒 A privacy dialog spells out exactly what stays local and what leaves the device
-- 🍪 A cookie banner asks before any analytics loads — reject it and Google Analytics is never fetched; preferences can be changed later from the privacy dialog
+- 🍪 No analytics, no error tracking and no cookies
 
 ## How it works 🔍
 
@@ -91,7 +91,6 @@ Everything stays in your browser, under a common `photo-map` prefix:
 | localStorage | `photo-map:language`     | interface language                            |
 | localStorage | `photo-map:layer`        | chosen base layer                             |
 | IndexedDB    | `photo-map` database     | thumbnails, previews and original photo blobs |
-| cookie       | `cc_cookie`              | your cookie-consent choice                    |
 
 The app is an installable PWA — a custom Workbox service worker precaches the app shell (offline start) and handles the Web Share Target; map tiles and city lookups still need network.
 

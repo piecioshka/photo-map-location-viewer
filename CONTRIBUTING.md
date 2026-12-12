@@ -10,13 +10,12 @@ npm install
 npm run dev        # dev server on the first free port from 3000
 ```
 
-No environment variables are needed to run the app. Two optional ones enable
-extra features (see [`.env.example`](.env.example)):
+No environment variables are needed to run the app. One optional variable enables
+an extra feature (see [`.env.example`](.env.example)):
 
 | Variable                | Effect when missing                  |
 | ----------------------- | ------------------------------------ |
 | `VITE_GOOGLE_CLIENT_ID` | the Google Drive button stays hidden |
-| `VITE_SENTRY_DSN`       | error monitoring is not initialized  |
 
 ## How the app is organized
 

@@ -78,8 +78,7 @@ const MESSAGES = {
     privacyLeavesDrive:
       "with Google Drive import: the standard Google sign-in and read-only Drive API requests",
     privacyFooter:
-      "No accounts and no server of ours. Anonymous visit statistics (Google Analytics) only if you accept cookies.",
-    cookieSettings: "Cookie settings",
+      "No accounts, no server of ours, no analytics and no cookies.",
     driveMyDrive: "My Drive",
     driveBack: "Back to the parent folder",
     driveClose: "Close",
@@ -164,8 +163,7 @@ const MESSAGES = {
     privacyLeavesDrive:
       "przy imporcie z Dysku Google: standardowe logowanie Google i zapytania do Dysku tylko do odczytu",
     privacyFooter:
-      "Bez kont i bez naszego serwera. Anonimowe statystyki odwiedzin (Google Analytics) tylko po akceptacji ciasteczek.",
-    cookieSettings: "Ustawienia ciasteczek",
+      "Bez kont, bez naszego serwera, bez analityki i bez ciasteczek.",
     driveMyDrive: "Mój dysk",
     driveBack: "Wróć do folderu nadrzędnego",
     driveClose: "Zamknij",
